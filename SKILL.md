@@ -1,6 +1,7 @@
 ---
 name: averlo-motion-studio
-description: Build and refine Three.js image-plane showcases with continuous choreography, spatial darkness, studio lighting and physical surface finish. Includes a runnable Remotion starter, original sample artwork and source-based motion examples; use for rendered motion films rather than ordinary UI transitions.
+description: Build and refine Three.js image-plane showcases with continuous choreography, spatial darkness, studio lighting and physical surface finish. Includes a runnable Remotion starter, original sample artwork and source-based motion examples; use for rendered motion films rather than ordinary UI transitions. It sets a strong creative direction, so invoke it only when explicitly requested by name.
+disable-model-invocation: true
 ---
 
 # Motion Studio
